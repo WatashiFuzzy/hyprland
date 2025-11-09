@@ -1,0 +1,212 @@
+* {
+    border: none;
+    border-radius: 0px;
+    font-family: "JetBrainsMono Nerd Font", "FontAwesome", sans-serif;
+    font-size: 12px;
+    min-height: 0px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#workspaces,
+#window,
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray {
+    background: rgba(30, 30, 46, 0.95);
+    padding: 4px 10px;
+    margin: 0px 3px;
+    border-radius: 10px;
+    color: #cdd6f4;
+}
+
+#workspaces {
+    padding: 3px 6px;
+}
+
+#workspaces button {
+    padding: 3px 8px;
+    border-radius: 6px;
+    color: #6c7086;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #89b4fa;
+    background: rgba(137, 180, 250, 0.2);
+}
+
+#workspaces button:hover {
+    color: #b4befe;
+    background: rgba(180, 190, 254, 0.1);
+}
+
+#window {
+    color: #b4befe;
+}
+
+#clock {
+    background: linear-gradient(135deg, #89b4fa 0%, #b4befe 100%);
+    color: #1e1e2e;
+    font-weight: bold;
+    padding: 4px 14px;
+}
+#custom-media {
+    background: linear-gradient(135deg, #89b4fa 0%, #b4befe 100%);
+    color: #1e1e2e;
+    font-weight: bold;
+    padding: 4px 14px;
+    border-radius: 10px;
+}
+#cpu {
+    color: #f38ba8;
+}
+
+#memory {
+    color: #a6e3a1;
+}
+
+#battery {
+    color: #a6e3a1;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #a6e3a1;
+}
+
+#battery.warning {
+    color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+    color: #f38ba8;
+}
+
+#network {
+    color: #94e2d5;
+}
+
+#network.disconnected {
+    color: #f38ba8;
+}
+
+#pulseaudio {
+    color: #cba6f7;
+}
+
+#pulseaudio.muted {
+    color: #6c7086;
+}
+
+* {
+    border: none;
+    border-radius: 0px;
+    font-family: "JetBrainsMono Nerd Font", "FontAwesome", sans-serif;
+    font-size: 12px;
+    min-height: 0px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#custom-nixos,
+#window,
+#clock,
+#cpu,
+#memory,
+#battery,
+#network,
+#pulseaudio,
+#tray {
+    background: rgba(30, 30, 46, 0.95);
+    padding: 4px 10px;
+    margin: 0px 3px;
+    border-radius: 10px;
+    color: #cdd6f4;
+}
+
+#custom-nixos {
+    padding: 3px 10px;
+    font-size: 12px;
+    color: #d4d4d4;
+    background: #1e1e1e;
+    font-weight: 500;
+}
+
+#custom-nixos:hover {
+    background: #2d2d2d;
+}
+
+#window {
+    color: #b4befe;
+}
+
+#clock {
+    background: linear-gradient(135deg, #89b4fa 0%, #b4befe 100%);
+    color: #1e1e2e;
+    font-weight: bold;
+    padding: 4px 14px;
+}
+
+#cpu {
+    color: #f38ba8;
+}
+
+#memory {
+    color: #a6e3a1;
+}
+
+#battery {
+    color: #a6e3a1;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: #a6e3a1;
+}
+
+#battery.warning {
+    color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+    color: #f38ba8;
+}
+
+#network {
+    color: #94e2d5;
+}
+
+#network.disconnected {
+    color: #f38ba8;
+}
+
+#pulseaudio {
+    color: #cba6f7;
+}
+
+#pulseaudio.muted {
+    color: #6c7086;
+}
+
+#tray {
+    padding: 4px 8px;
+}
+
+#cpu:hover,
+#memory:hover,
+#battery:hover,
+#network:hover,
+#pulseaudio:hover,
+#clock:hover,
+#custom-nixos:hover {
+    background: rgba(137, 180, 250, 0.2);
+}
